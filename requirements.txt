@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+pydantic>=2.0,<3.0
+openai
+python-dotenv>=1.0,<2.0
+chromadb
+python-multipart>=0.0.9,<1.0
